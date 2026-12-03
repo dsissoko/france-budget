@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/dsissoko/france-budget/compare/v1.1.1...v1.1.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **ui:** clarify citizen participation on homepage ([714010f](https://github.com/dsissoko/france-budget/commit/714010fcd5601c7b4344acc051551185f004b587))
+* **ui:** renforcer l’accroche citoyenne de l’accueil ([512a64b](https://github.com/dsissoko/france-budget/commit/512a64b92987b66aece16fefdddda194ca152020))
+
 ## [1.1.1](https://github.com/dsissoko/france-budget/compare/v1.1.0...v1.1.1) (2026-12-03)
 
 
