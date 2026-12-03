@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {describe, expect, it} from 'vitest';
 import {publishedBudgetUrl, readBudgetLink, samePublishedScenario} from './share';
 
@@ -18,5 +19,14 @@ describe('shareable published budgets',()=>{
   });
   it('rejects unpublished changes',()=>{
     expect(samePublishedScenario(current,{budget:{revenues:{vat:100},expenses:{health:120}},picked:['m1','m2']},zero.revenues,zero.expenses)).toBe(false);
+  });
+});
+
+describe('public share routing',()=>{
+  it('routes permanent budget links to the V2 share API',()=>{
+    const config=JSON.parse(readFileSync(new URL('../vercel.json',import.meta.url),'utf8'));
+    expect(config.rewrites.filter((rule:{source:string})=>rule.source==='/b/:id')).toEqual([
+      {source:'/b/:id',destination:'/api/v2/share/:id'}
+    ]);
   });
 });

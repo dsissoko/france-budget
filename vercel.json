@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/b/:id",
-      "destination": "/api/share/:id"
+      "destination": "/api/v2/share/:id"
     }
   ]
 }
