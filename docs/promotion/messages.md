@@ -57,3 +57,21 @@ Ces textes sont des brouillons adaptables. Ils n'ont pas été envoyés.
 ## Follow-up non intrusif (si échange engagé)
 
 > Bonjour, je reviens une seule fois vers vous au sujet de Mon Budget Citoyen. Si vous avez eu l'occasion de regarder, je suis preneur de votre avis, notamment sur la pertinence du simulateur pour vos lecteurs. Sans réponse, je n'insisterai pas.
+
+## E-mail à La France insoumise — avis sur le programme budgétaire
+
+**Objet :** Mon Budget Citoyen – Votre avis sur notre initiative citoyenne
+
+> Bonjour,
+>
+> J’ai développé une application citoyenne indépendante visant à faciliter la compréhension du budget de la France, la comparaison des propositions budgétaires des formations politiques et la participation des citoyens au débat budgétaire.
+>
+> https://mon-budget-citoyen.vercel.app
+>
+> Votre programme budgétaire y est notamment représenté à partir de vos publications.
+>
+> Je serais très intéressé par votre avis sur cette initiative et, plus particulièrement, sur la fidélité de la représentation de votre programme budgétaire. Vos éventuelles remarques et corrections seraient les bienvenues.
+>
+> Bien cordialement,
+>
+> David Sissoko
